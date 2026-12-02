@@ -1,12 +1,10 @@
 # Platform Capabilities
 
-The Continuous Intelligence Platform (CIP) is more than a document management system. It is an autonomous intelligence platform designed to help organizations understand, verify, and continuously improve their knowledge.
+The Continuous Intelligence Platform (CIP) is an autonomous, provider-agnostic, compound AI platform engineered to acquire, understand, connect, verify, and continuously evolve organizational knowledge.
 
-Where the **Technical Library** explains **how** the platform is engineered, the **Platform Capabilities** collection explains **what** the platform enables organizations to accomplish.
+Where the Technical Library explains how the platform is engineered, the Platform Capabilities collection explains what the platform enables organizations to accomplish.
 
-These documents describe the major capabilities built upon the platform's architectural foundation and demonstrate how information integrity, explainable artificial intelligence, deterministic traceability, and autonomous processing combine to solve real-world organizational problems.
-
----
+These documents describe the major capabilities built upon the platform's architectural foundation and demonstrate how information integrity, explainable artificial intelligence, deterministic traceability, independent verification, and autonomous processing combine to address real-world organizational problems.
 
 ## Purpose
 
@@ -19,39 +17,58 @@ The Platform Capabilities collection is intended for:
 - Developers
 - Technical Reviewers
 
-Its purpose is to demonstrate how CIP transforms project information into trustworthy organizational knowledge while preserving complete source and information lineage and explainable decision making.
-
----
+Its purpose is to demonstrate how CIP transforms fragmented organizational information into traceable, verifiable, and evolving knowledge while preserving authoritative source information, information lineage, historical context, and explainable decision making.
 
 ## Platform Today
 
 Version 1.0 establishes a validated architectural and component foundation that includes:
 
 - Autonomous platform runtime
-- Multi-format document ingestion
+- Multi-format organizational information and artifact ingestion
 - Canonical record architecture
+- Authoritative source preservation
 - Source and information traceability
-- Visual intelligence
+- Multimodal information acquisition
+- Visual intelligence and contextual recovery
+- Comparative handwritten observation
 - Communication and email intelligence
+- Discovery and contextual intelligence
+- Observation and entity intelligence
+- Independent verification
+- Information coverage and completeness assessment
 - Explainable AI responses
-- Knowledge Evolution
+- Knowledge evolution
 - Answer accountability
-- Cross-document relationship architecture
+- Artifact and contextual relationship architecture
 - Forensic investigation workflows
 - Immutable artifact identity
+- Human-in-the-loop escalation and accountability
+- Provider-agnostic AI integration
 
-The underlying component responsibilities completed standalone Validation against real operational documentation before being incorporated into the unified autonomous platform.
+The underlying component responsibilities completed standalone Validation against real operational information before being incorporated into the unified autonomous platform.
 
-The Continuous Intelligence Platform has completed Implementation Verification and is currently in Baseline Testing against real operational project information.
+The Continuous Intelligence Platform has completed Implementation Verification and demonstrated autonomous platform execution.
 
----
+Baseline Tests I and II have established execution references for evaluating integrated platform behavior, artifact routing, information acquisition, source preservation, verification states, and downstream information availability.
+
+Subsequent engineering research has expanded comparative handwritten observation, visual context interpretation, and discovery intelligence. These enhancements strengthen information acquisition and extend the depth of reliable information and contextual knowledge that can reasonably be acquired from individual agents and their combined responsibilities.
+
+The platform is approaching the completion of its current backend development and baseline testing phase. Recent capability enhancements remain subject to applicable validation and integrated evaluation.
+
+Establishing an operational baseline does not establish a limit on the platform's capabilities.
 
 ## Platform Growth
 
-Future platform growth will extend the capabilities of the Continuous Intelligence Platform while preserving the engineering principles established by the platform and incorporating what is learned through Baseline Testing.
+The next planned development phase will focus on frontend architecture and user interaction, making the platform's accumulated organizational knowledge, supporting evidence, verification states, investigation capabilities, and evolving answers accessible to users.
+
+Future platform growth will extend the established intelligence capabilities of the Continuous Intelligence Platform while preserving its engineering principles and incorporating what is learned through Baseline Testing and continued research.
 
 Examples include:
 
+- Accessible knowledge exploration
+- Source-supporting evidence review
+- Visualization of information relationships
+- Answer history and knowledge-evolution presentation
 - Enterprise authentication and authorization
 - Executive dashboards
 - Enterprise administration tools
@@ -61,11 +78,11 @@ Examples include:
 
 Future capabilities will build upon the existing architecture rather than redefine it.
 
----
+Individual agents and architectural responsibilities can continue to evolve as technology, research, and organizational requirements advance.
 
 ## Long-Term Vision
 
-The long-term vision of the Continuous Intelligence Platform extends beyond document management toward enterprise knowledge intelligence.
+The long-term vision of the Continuous Intelligence Platform is to extend its established architectural foundation toward enterprise-wide intelligence, enabling organizations to acquire, connect, verify, and continuously evolve knowledge across operational environments.
 
 Future architectural direction includes:
 
@@ -75,26 +92,39 @@ Future architectural direction includes:
 - Distributed processing
 - Enterprise-scale persistence
 - High-performance processing modules
-- Autonomous knowledge discovery
+- Expanded autonomous knowledge discovery
 - Continuous organizational learning
+- Native technical-information intelligence
+- Expanded operational and investigative intelligence
 
-The objective is to create an autonomous intelligence platform that continuously transforms organizational information into trusted knowledge.
----
+The objective is to extend the platform's established intelligence capabilities across increasingly complex organizational environments while preserving information integrity, source lineage, independent verification, human authority, and accountability.
+
+A person's ability to ask an important question should never be limited by their ability to understand the technology required to answer it.
 
 ## Capability Documents
 
-Each document within this collection explores one major capability of the platform.
+Each document within this collection explores a major capability or engineering responsibility of the platform.
 
 | Capability | Description |
-|------------|-------------|
-| **Knowledge Evolution** | Explains how the platform preserves historical answers, evaluates newly introduced information, and explains why conclusions change over time. |
-| **Operational Intelligence** | Describes how information, observations, and relationships are transformed into actionable organizational insight. |
-| **Evidence Impact Analysis** | Explains how newly discovered information automatically identifies affected conclusions and supporting records. |
-| **Notification Engine** | Describes intelligent notifications generated when information changes affect existing knowledge. |
-| **Security and Access** | Describes the architecture for enterprise authentication, authorization, and controlled access to sensitive organizational information. |
-| **Emerging Capabilities** | Describes future platform directions that extend the architectural foundation established by Version 1.0. |
+|---|---|
+| [Intelligent Document Extraction](intelligent-document-extraction.md) | Explains the platform's specialized information acquisition responsibilities, artifact interpretation, authoritative source preservation, and traceable extraction. |
+| [Knowledge Evolution](knowledge-evolution.md) | Explains how the platform preserves historical answers, evaluates newly introduced information, and explains why conclusions change over time. |
+| [Platform Validation](platform-validation.md) | Describes the engineering methodology used to evaluate individual component responsibilities and integrated platform behavior. |
 
----
+### Additional Capability Documentation
+
+Additional capability documentation may address:
+
+- Comparative Visual Intelligence
+- Discovery and Contextual Intelligence
+- Communication Intelligence
+- Operational Intelligence
+- Evidence Impact Analysis
+- Notification Engine
+- Security and Access
+- Emerging Capabilities
+
+These subjects represent existing architectural responsibilities, expanding capabilities, or future engineering directions. Their inclusion does not establish that every capability has completed integrated validation or production deployment.
 
 ## Relationship to the Technical Library
 
@@ -116,6 +146,12 @@ Topics include:
 Explains what the platform enables organizations to accomplish.
 
 Together these collections provide both the engineering foundation and the operational value of the Continuous Intelligence Platform.
+
+## Public Platform Documentation
+
+Current and historical editions of the Continuous Intelligence Platform Overview and Technical Overview are available at [eco619.com](https://eco619.com).
+
+Earlier editions are preserved as part of the platform's development record, documenting the continued evolution of its architecture, intelligence capabilities, and engineering objectives.
 
 ---
 
