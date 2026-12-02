@@ -107,7 +107,7 @@ Each document within this collection explores a major capability or engineering 
 
 | Capability | Description |
 |---|---|
-| [Intelligent Document Extraction](intelligent-document-extraction.md) | Explains the platform's specialized information acquisition responsibilities, artifact interpretation, authoritative source preservation, and traceable extraction. |
+| [Intelligent Information Acquisition](intelligent-information-acquisition.md) | Explains the platform's specialized information acquisition responsibilities, visual interpretation, contextual discovery, authoritative source preservation, and verification boundaries. |
 | [Knowledge Evolution](knowledge-evolution.md) | Explains how the platform preserves historical answers, evaluates newly introduced information, and explains why conclusions change over time. |
 | [Platform Validation](platform-validation.md) | Describes the engineering methodology used to evaluate individual component responsibilities and integrated platform behavior. |
 
