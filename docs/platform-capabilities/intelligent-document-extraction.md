@@ -1,6 +1,6 @@
-# Intelligent Document Extraction
+# Intelligent Information Acquisition
 
-Version: 1.0
+Version: 1.1
 
 Status: Published
 
@@ -8,23 +8,23 @@ Status: Published
 
 ## Introduction
 
-Most document systems focus on extracting text.
+Intelligent Information Acquisition is a specialized capability within the Continuous Intelligence Platform (CIP) responsible for acquiring, recovering, interpreting, and verifying information while preserving authoritative source identity, contextual relationships, and information lineage.
 
-The Continuous Intelligence Platform (CIP) focuses on understanding documents.
+Information acquisition encompasses multiple complementary processing responsibilities, including native extraction, optical character recognition, visual observation, contextual interpretation, comparative analysis, recovery, and discovery.
 
-Document extraction is the process of identifying, recovering, validating, and preserving information contained within an artifact while maintaining complete source traceability and confidence in the extracted information.
+The platform evaluates the characteristics of each artifact to determine appropriate processing paths, assess information coverage, preserve information integrity, and record supporting evidence, verification states, and unresolved interpretations.
 
-Rather than treating every document as a page of text, the platform evaluates each artifact to determine the most authoritative extraction strategy, measures document coverage, preserves information integrity, and records the confidence associated with every observation.
-
-The objective is not simply to read documents—it is to understand documents, preserve their source information, reconstruct their context, and transform organizational information into trustworthy knowledge.
+The objective is to acquire reliable information and preserve the context necessary for transforming organizational information into traceable, verifiable, and evolving knowledge.
 
 ---
 
 ## Why This Capability Exists
 
-Organizations rely upon documents to preserve decisions, approvals, engineering intent, project history, and organizational knowledge.
+Organizations accumulate information through operational activities, communications, engineering processes, decisions, approvals, investigations, and historical records.
 
-Many of these documents contain information that extends far beyond machine-readable text, including:
+Important information may exist across multiple artifacts, representations, participants, and points in time.
+
+This information can include:
 
 - Engineering markups
 - Handwritten notes
@@ -32,70 +32,89 @@ Many of these documents contain information that extends far beyond machine-read
 - Approval stamps
 - Diagrams
 - Embedded images
-- Legacy document formats
+- Legacy information formats
 - Email conversations
 - Visual annotations
+- Metadata
+- Contextual relationships
+- Operational observations
 
-Traditional OCR converts images into text.
+Individual processing methods may acquire only a portion of the information contained within an artifact.
 
-CIP transforms artifacts into trustworthy organizational knowledge.
+The platform therefore employs complementary processing responsibilities to acquire information that may not be observable, distinguishable, or recoverable through a single processing path.
+
 ---
 
 ## Core Capabilities
 
-The platform provides intelligent document extraction through multiple complementary capabilities.
+The platform provides intelligent information acquisition through multiple complementary architectural responsibilities.
 
-### Multi-Format Extraction
+### Multi-Format Information Acquisition
 
-Supports extraction from numerous artifact types including:
+Information acquisition supports multiple artifact formats and processing paths, including:
 
 - PDF
 - DOCX
 - Legacy DOC
-- MSG
+- XLS
+- XLSX
+- MSG and email
 - Images
-- Metadata
-- OCR
-- Future document formats
+- Metadata processing
+- Optical character recognition
+- Additional supported and recovered formats
+
+The architecture permits additional specialized processing capabilities to be introduced without redefining authoritative source identity, information lineage, or downstream verification responsibilities.
 
 ---
 
 ### Intelligent Extraction Strategy
 
-The platform determines the most authoritative extraction method before performing OCR.
+Extraction is a specialized information acquisition responsibility.
 
-Whenever possible, native document content is preferred over optical character recognition.
+The platform evaluates available format evidence and processing capabilities to determine appropriate extraction and recovery paths.
+
+Whenever possible, native information is preferred over optical character recognition for acquiring machine-readable content.
 
 OCR is used when necessary—not by default.
+
+Native extraction, OCR, and visual interpretation may serve complementary responsibilities where a single processing path cannot adequately represent the available information.
 
 ---
 
 ### Multi-Path Verification
 
-Information extracted through one method may be compared against independent extraction paths to improve confidence and identify inconsistencies.
+Information acquired through one method may be compared against independent processing paths to improve confidence and identify inconsistencies.
 
 Examples include:
 
 - Native PDF text versus OCR
 - Legacy DOC extraction versus converted DOCX
 - OCR versus visual interpretation
+- Comparative readings of handwritten information
+- Cross-path information consistency assessment
+
+Agreement between processing paths can provide additional supporting evidence. Disagreement may identify information requiring further investigation, recovery, or verification.
+
+Successful processing does not independently establish information completeness or verification.
 
 ---
 
-### Document Coverage
+### Information Coverage
 
-Extraction quality is measured.
+Information acquisition is evaluated against the characteristics of the authoritative artifact and the responsibilities of the applicable processing paths.
 
-The platform records:
+The platform records, where applicable:
 
-- Successfully extracted content
+- Successfully acquired information
 - Unreadable regions
 - Missing pages
-- Extraction confidence
-- Coverage percentage
+- Information acquisition confidence
+- Coverage measurements
 - Verification status
+- Information requiring additional review
 
-This allows users to understand both what was extracted and what may require further review.
+This allows users to understand what information has been acquired, what remains unresolved, and what may require further investigation.
 
 ---
 
@@ -117,7 +136,7 @@ This includes:
 
 Annotations are treated as contextual information rather than isolated text.
 
-Rather than extracting handwritten words independently, the platform evaluates relationships between annotations, their visual characteristics, their location within the document, and their relationship to surrounding engineering content.
+The platform evaluates relationships between annotations, their visual characteristics, their location within the authoritative artifact, and their relationship to surrounding engineering content.
 
 During validation using real-world engineering documentation, the platform identified:
 
@@ -136,59 +155,132 @@ The platform may also identify:
 - Cross-page annotation relationships
 - Engineering review workflows
 
-These observations remain traceable to the original artifact and are preserved together with confidence measurements, supporting evidence, and complete source lineage.
+These observations remain traceable to the original artifact and are preserved together with applicable confidence measurements, supporting evidence, and source lineage.
+
+---
+
+### Comparative Visual Intelligence
+
+Comparative visual intelligence extends information acquisition through the evaluation of multiple readings of the same visual information.
+
+Recent engineering development has expanded the platform's responsibilities to include:
+
+- Comparative handwritten observation
+- Cross-reading consistency assessment
+- Identification of agreements and inconsistencies
+- Identification of additional observable information
+- Preservation of unresolved visual interpretations
+- Comparative visual information acquisition
+
+The objective is to determine whether additional reliable information can be acquired through comparative processing that may not have been identified during an initial reading.
+
+Directly observable information, contextual interpretation, inferred relationships, and verified findings remain distinguishable within the architecture.
+
+Comparative agreement does not automatically establish verification.
+
+---
+
+### Discovery and Contextual Intelligence
+
+Discovery intelligence evaluates acquired information for additional observations, contextual relationships, and potentially significant information that may warrant further investigation.
+
+Its responsibilities extend beyond the initial acquisition of information to include:
+
+- Contextual discovery
+- Identification of additional information within acquired records
+- Identification of potentially significant observations
+- Identification of contextual relationships
+- Preservation of discovery-supporting evidence
+- Identification of information requiring further investigation
+
+Discovery intelligence remains distinguishable from extraction, interpretation, and verification.
+
+Newly discovered information must retain its supporting source context and remain subject to applicable verification requirements.
+
+Individual discovery capabilities can continue to evolve as information requirements, agent responsibilities, and AI model capabilities advance.
 
 ---
 
 ### Source Integrity and Traceability
 
-Every extraction preserves:
+Information acquisition preserves, where applicable:
 
 - Original artifact identity
-- Page references
-- Source locations
+- Authoritative source references
+- Page and source-location references
+- Contextual information
+- Parent and derivative lineage
+- Supporting evidence
 - Confidence measurements
-- Complete traceability
 - Verification history
+- Unresolved information and interpretations
+
+Derived information does not replace the authoritative source.
+
+AI-generated interpretations remain distinguishable from directly acquired information and independently verified findings.
 
 ---
 
 ## Business Value
 
-Intelligent Document Extraction enables organizations to recover, preserve, and understand information that is often overlooked or lost during traditional document processing.
+Intelligent Information Acquisition enables organizations to acquire, preserve, connect, and evaluate information that may otherwise remain overlooked, fragmented, or unresolved.
 
-Rather than simply extracting text, the platform reconstructs document context, identifies relationships between annotations, measures extraction quality, and preserves complete source traceability.
-
-By combining authoritative extraction, visual interpretation, multi-path verification, and confidence measurement, the CIP enables organizations to:
+By combining specialized processing, visual intelligence, contextual discovery, comparative analysis, source preservation, and independent verification, CIP is designed to enable organizations to:
 
 - Reduce investigation time.
 - Improve confidence in AI-generated answers.
+- Identify information that may have been overlooked during initial processing.
 - Preserve engineering and organizational knowledge.
-- Detect relationships that extend across multiple documents and drawing sheets.
-- Support engineering, legal, regulatory, insurance, and historical investigations with complete source lineage and traceability.
-- Transform organizational documents into explainable, trustworthy knowledge.
+- Discover contextual relationships across artifacts, communications, and operational records.
+- Reconstruct operational histories and decision-making context.
+- Identify information requiring further investigation or verification.
+- Support engineering, legal, regulatory, insurance, and historical investigations through traceable supporting evidence.
+- Transform fragmented organizational information into explainable, verifiable, and evolving knowledge.
 
 ---
 
 ## Relationship to Other Platform Capabilities
 
-Document Extraction provides the foundation for numerous platform capabilities including:
+Intelligent Information Acquisition provides supporting information to other architectural responsibilities and platform capabilities, including:
 
+- Observation and Entity Intelligence
+- Relationship and Investigation Intelligence
+- Communication Intelligence
 - Knowledge Evolution
 - Evidence Impact Analysis
 - Operational Intelligence
 - Explainable AI
 - Answer Accountability
 
-Without trustworthy extraction, trustworthy organizational knowledge cannot exist.
+Information acquisition, interpretation, verification, relationship construction, and knowledge evolution remain distinguishable architectural responsibilities.
+
+Trustworthy organizational knowledge depends upon reliable information acquisition, authoritative source preservation, contextual understanding, independent verification, and accountable interpretation.
+
+---
+
+## Engineering Status
+
+The platform's foundational information acquisition responsibilities underwent standalone Validation before incorporation into the unified autonomous execution architecture.
+
+Implementation Verification and Baseline Tests I and II have established execution references for evaluating integrated information acquisition, artifact routing, source preservation, verification states, and downstream information availability.
+
+Subsequent engineering development has expanded comparative visual intelligence and discovery intelligence.
+
+These enhancements remain subject to applicable validation and integrated evaluation as the platform approaches completion of its current backend development and baseline testing phase.
+
+Establishing an operational baseline does not establish a limit on the platform's information acquisition capabilities.
 
 ---
 
 ## Design Philosophy
 
-The objective of document extraction is not simply to recover text.
+Information acquisition is an architectural responsibility within a broader organizational intelligence platform.
 
-The objective is to preserve source information, understand context, measure confidence, reconstruct document relationships, and transform organizational documents into explainable, trustworthy knowledge while maintaining complete source traceability.
+Its objective is to acquire reliable information, preserve authoritative sources, understand context, identify additional information, maintain traceable relationships, and provide supporting evidence for independent verification and subsequent knowledge responsibilities.
+
+Information acquisition does not independently establish organizational knowledge.
+
+Organizational knowledge emerges through the governed interaction of information acquisition, contextual interpretation, discovery, relationship intelligence, verification, and continuous knowledge evolution.
 
 ---
 
