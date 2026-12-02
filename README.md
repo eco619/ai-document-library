@@ -2,7 +2,7 @@
 
 **Formerly developed as the AI Document Library**
 
-**An autonomous, provider-agnostic information-intelligence platform engineered to preserve authoritative source information, establish artifact identity and lineage, execute specialized processing through governed handoffs, verify what it knows, connect information across artifacts and time, and evolve organizational knowledge as new information becomes available.**
+**An autonomous, provider-agnostic, compound AI platform engineered to preserve authoritative source information, establish artifact identity and lineage, execute specialized processing through governed handoffs, discover and connect information across artifacts and time, independently verify acquired knowledge, and evolve organizational understanding as new information becomes available.**
 
 The **Continuous Intelligence Platform** is an eco619 research and engineering platform for transforming fragmented operational information into traceable, verifiable, and evolving organizational knowledge.
 
@@ -38,15 +38,21 @@ The GitHub repository name and historical implementation identifiers may continu
 
 ---
 
-## Current Engineering State — Baseline Testing
+## Current Engineering State — December 2026
 
 The platform has progressed beyond isolated component development.
 
 Major responsibilities were developed and validated independently before being connected into a singular autonomous execution environment. The current implementation contains explicit orchestration, project intake, artifact registration, format identification, specialized reader queues, parallel reader supervision, job claiming, heartbeats, abandoned-job recovery, reader-execution verification, derivative processing, embedded-artifact routing, metadata and artifact review, OCR, visual processing, summaries, observations, relationships, and downstream knowledge-record responsibilities.
 
-Integration and implementation verification of the autonomous platform have been completed. Current engineering work is focused on **baseline testing and end-to-end evaluation** against known project information to establish baseline system behavior and determine whether processing results, relationships, verification states, and resulting information are supported by the authoritative source record.
+Integration and implementation verification of the autonomous platform have been completed. Baseline Tests I and II have established execution references for evaluating integrated platform behavior, information acquisition, artifact routing, source preservation, verification states, and downstream information availability.
 
-A controlled multi-format execution has been recorded to make the implemented processing sequence directly observable.
+Diagnostic investigations during baseline testing identified routing requirements, model response timeouts, and token allocation limitations affecting downstream processing. These findings have guided targeted adjustments and further evaluation of individual agent responsibilities.
+
+Subsequent development has expanded comparative handwritten observation, visual context interpretation, and discovery intelligence. The objective extends beyond successful execution to determining how much reliable information and contextual knowledge can reasonably be acquired from individual agents and their combined responsibilities.
+
+The platform is approaching the completion of its current backend development and baseline testing phase. The next planned development phase will focus on frontend architecture and user interaction.
+
+Establishing an operational baseline does not establish a limit on the platform's capabilities. Individual agents and architectural responsibilities can continue to evolve as technology, research, and organizational requirements advance.
 
 **▶ [Watch the Autonomous Platform — Controlled Implementation Verification](docs/implementation-verification/autonomous-platform-controlled-execution.md)**
 
@@ -394,8 +400,12 @@ The implementation includes responsibilities for:
 - region construction;
 - markup-context recovery;
 - visual recovery;
-- visual analysis; and
-- visual verification.
+- visual analysis;
+- visual verification;
+- comparative handwritten observation;
+- cross-reading consistency assessment;
+- identification of additional observable information; and
+- preservation of unresolved visual interpretations; and comparative visual information acquisition.
 
 Relevant visual information can include:
 
@@ -413,6 +423,12 @@ Relevant visual information can include:
 - other non-textual information.
 
 The objective is not merely image description. Visual processing must preserve the relationship between an interpretation, the location/context in which the information appeared, and the authoritative artifact from which it originated.
+
+Recent visual intelligence research has expanded the platform's ability to compare multiple readings of handwritten information, identify agreements and inconsistencies, and recover additional observable information that may not have been acquired during an initial reading.
+
+The objective is to extend information acquisition beyond conventional OCR and visual description while preserving the distinction between directly observable information, contextual interpretation, inferred relationships, and verified findings.
+
+Comparative visual intelligence establishes an expanded operational capability while preserving opportunities for continued development as multimodal technologies evolve.
 
 ---
 
@@ -436,6 +452,12 @@ AI-generated information remains distinguishable from deterministic source recor
 
 The architecture is not dependent on a single AI provider or model.
 
+Model-dependent processing requirements are evaluated against the information acquisition objectives and responsibilities of individual agents.
+
+Successful model execution does not establish that sufficient information has been acquired. Response time limitations, token allocation, information coverage, and output consistency are considered when evaluating whether an agent has adequately fulfilled its assigned responsibility.
+
+Individual AI-assisted capabilities can be expanded without redefining the platform's authoritative source, provenance, verification, or knowledge architecture.
+
 ```text
 Platform Responsibility
         │
@@ -452,7 +474,7 @@ Provider replacement must not require redesign of artifact identity, provenance,
 
 ---
 
-## 11. Observation, Entity, Relationship & Investigation Intelligence
+## 11. Observation, Discovery, Entity, Relationship & Investigation Intelligence
 
 Higher-level organizational intelligence depends on relationships, not isolated extracted text.
 
@@ -463,8 +485,12 @@ The platform maintains separate responsibilities for:
 - relationship records;
 - relationship registries;
 - relationship repair/migration;
-- investigation indexes; and
-- lineage among source and derived records.
+- investigation indexes;
+- lineage among source and derived records;
+- contextual discovery;
+- discovery of additional information within acquired records;
+- identification of potentially significant contextual relationships; and
+- discovery-supporting evidence preservation.
 
 Conceptually:
 
@@ -485,6 +511,12 @@ Artifact
 ```
 
 The objective is to reconstruct how information participates in an operational history, not merely whether two documents contain similar language.
+
+Discovery intelligence extends beyond conventional extraction and entity identification by examining acquired information for additional observations, contextual relationships, and potentially significant information that may warrant further investigation.
+
+Discovery remains distinguishable from verification. Newly discovered information must retain its source context and remain subject to applicable information coverage, source-support, and verification requirements.
+
+The architecture permits discovery capabilities to evolve independently as information requirements, agent responsibilities, and model capabilities advance.
 
 ---
 
@@ -1092,7 +1124,11 @@ The active implementation is centered on:
 - relationship records; and
 - traceable knowledge records.
 
-Current engineering priority is baseline testing and end-to-end evaluation of the unified platform against known project information before introducing infrastructure complexity that is not required to evaluate the established architecture and resulting system behavior.
+Current engineering priorities focus on establishing a dependable backend operational baseline, evaluating integrated platform behavior, maximizing reliable information acquisition, and validating recent capability enhancements against known historical project information.
+
+With autonomous execution and implementation verification established, the next planned development phase will focus on frontend architecture and user interaction. The frontend will provide access to accumulated organizational knowledge, source-supporting information, verification states, investigation capabilities, and evolving answers without requiring users to understand the underlying platform architecture.
+
+Infrastructure and deployment technologies will continue to be introduced according to demonstrated engineering requirements rather than unnecessary architectural complexity.
 
 ## Architectural Extension Points
 
@@ -1108,10 +1144,13 @@ Future deployment requirements may justify:
 - additional storage engines;
 - additional AI providers;
 - additional technical-artifact processors;
-- native CAD processing; and
-- other specialized information services.
-
-These are extension points, not claims that every technology is currently operational.
+- native CAD processing;
+- other specialized information services;
+- frontend architecture and user interaction;
+- source-grounded knowledge exploration;
+- visualization of information relationships;
+- answer history and knowledge-evolution presentation; and
+- accessible verification and supporting-evidence review.
 
 Technology is selected to satisfy an engineering responsibility—not to define the architecture.
 
@@ -1189,6 +1228,15 @@ Detailed engineering material is maintained in the
 
 ---
 
+### Public Platform Documentation
+
+Current and historical editions of the Continuous Intelligence Platform documentation are maintained at [eco619.com](https://eco619.com).
+
+The December 2026 editions reflect expanded intelligence capabilities, autonomous platform execution, engineering baseline testing, and the platform's continued architectural evolution.
+
+Earlier editions are preserved as part of the platform's development history, consistent with the architectural principle that evolving knowledge should not erase how earlier understanding was established.
+
+---
 ## Independent Research & Development
 
 The **Continuous Intelligence Platform** is an independent research and development project created and developed through **eco619**.
@@ -1198,5 +1246,6 @@ The platform is an operational autonomous system developed through independent r
 The work is independently developed and is not presented as a product or implementation created on behalf of an employer, client, AI provider, or other organization.
 
 ---
+**A person’s ability to ask an important question should never be limited by their ability to understand the technology required to answer it.**
 
 **Technology should strengthen human judgment—never replace it.**
