@@ -1,6 +1,6 @@
 # Continuous Intelligence Platform
 
-**Formerly developed as the AI Document Library**
+**Independent Research & Engineering by eco619**
 
 **An autonomous, provider-agnostic, compound AI platform engineered to preserve authoritative source information, establish artifact identity and lineage, execute specialized processing through governed handoffs, discover and connect information across artifacts and time, independently verify acquired knowledge, and evolve organizational understanding as new information becomes available.**
 
@@ -30,7 +30,7 @@ For additional context, see the [CIP Architectural Overview](https://eco619.com/
 
 The platform was originally developed under the name **AI Document Library**.
 
-As the architecture expanded beyond document reading into autonomous execution, artifact intelligence, relationship reconstruction, continuous information ingestion, governed question-and-answer records, knowledge evolution, and future native technical-information processing, **Continuous Intelligence Platform** became the more accurate name.
+As the architecture evolved to incorporate autonomous execution, artifact intelligence, relationship reconstruction, continuous information ingestion, governed question-and-answer records, knowledge evolution, and native technical-information processing as an architectural direction, Continuous Intelligence Platform became the more accurate representation of its purpose and capabilities.
 
 References to **AI Document Library** in earlier engineering documentation, demonstrations, development records, repository paths, script identifiers, and publications refer to the same platform under its former name.
 
@@ -97,9 +97,9 @@ The purpose of this repository is to make the architecture technically reviewabl
 
 # Architectural Objective
 
-The Continuous Intelligence Platform is not a document search engine, a generic RAG wrapper, or a collection of file parsers.
+The Continuous Intelligence Platform is an autonomous, compound AI architecture engineered to acquire, connect, interpret, verify, and continuously evolve organizational knowledge.
 
-Its objective is to maintain a traceable chain from authoritative source information through processing, verification, relationship construction, questions, answers, and later knowledge evolution.
+Its objective is to maintain a traceable chain from authoritative source information through information acquisition, contextual discovery, interpretation, verification, relationship construction, questions, answers, and subsequent knowledge evolution.
 
 ```text
 Authoritative Source
@@ -404,8 +404,9 @@ The implementation includes responsibilities for:
 - visual verification;
 - comparative handwritten observation;
 - cross-reading consistency assessment;
-- identification of additional observable information; and
-- preservation of unresolved visual interpretations; and comparative visual information acquisition.
+- identification of additional observable information; 
+- preservation of unresolved visual interpretations; and
+- comparative visual information acquisition.
 
 Relevant visual information can include:
 
@@ -476,7 +477,7 @@ Provider replacement must not require redesign of artifact identity, provenance,
 
 ## 11. Observation, Discovery, Entity, Relationship & Investigation Intelligence
 
-Higher-level organizational intelligence depends on relationships, not isolated extracted text.
+Organizational intelligence depends on understanding information within its operational, contextual, temporal, and relational environment.
 
 The platform maintains separate responsibilities for:
 
@@ -510,7 +511,7 @@ Artifact
      Investigation Context
 ```
 
-The objective is to reconstruct how information participates in an operational history, not merely whether two documents contain similar language.
+The objective is to reconstruct how information, participants, observations, events, decisions, and relationships contribute to an organization's operational history and evolving knowledge.
 
 Discovery intelligence extends beyond conventional extraction and entity identification by examining acquired information for additional observations, contextual relationships, and potentially significant information that may warrant further investigation.
 
@@ -742,7 +743,7 @@ It supports investigation of:
 
 Native CAD intelligence is an active architectural direction for the Continuous Intelligence Platform.
 
-The objective is **not** to convert a `.dwg` file to PDF, render it as an image, and treat the result as another document for a vision model.
+The objective is to acquire intelligence directly from native CAD structures while preserving technical relationships, source lineage, discipline responsibilities, and contextual information that may not remain distinguishable through conversion or visual representation alone.
 
 A DWG is a structured technical information environment.
 
