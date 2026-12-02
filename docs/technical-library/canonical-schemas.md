@@ -257,19 +257,19 @@ A new record should be established when a distinguishable authoritative responsi
 
 ---
 
-## Public Specification and Implementation Boundaries
+## Public Architecture and Implementation Governance
 
-This specification describes the platform's canonical record architecture, information contracts, responsibility boundaries, and governing design principles.
+This specification establishes the platform's canonical record architecture, governed information contracts, responsibility isolation, and principles supporting continuous architectural evolution.
 
-Detailed production schemas, field-level definitions, processing dependencies, validation logic, and implementation-specific information are maintained within the platform's engineering environment.
+The public specification describes the architectural intent, relationships, and governing responsibilities of the platform. Detailed production schemas, field-level definitions, processing dependencies, validation logic, and implementation-specific information are maintained within the platform's engineering environment.
 
-The backend architecture has undergone standalone component Validation, Implementation Verification, two Baseline Tests, and extensive PDF visual intelligence testing. Observations from these engineering activities have guided architectural refinement, information acquisition improvements, and the expansion of individual agent responsibilities.
+The relationship between architecture and implementation is evolutionary. Observations acquired through autonomous execution, component testing, baseline evaluations, and engineering research inform the continued refinement of canonical structures and individual intelligence responsibilities.
 
-The current engineering focus is on establishing a dependable backend operational baseline and further evaluating the quality, completeness, and reliability of acquired intelligence.
+Existing canonical structures represent the platform's established information contracts rather than the limits of its intelligence. As new information, observations, relationships, and architectural requirements emerge, governed engineering processes provide for their evaluation and incorporation while preserving authoritative identity, historical knowledge, source lineage, and interoperability.
 
-The remaining untested agent responsibility is associated with frontend interaction, including receiving user questions and returning platform-generated responses. Evaluation of this responsibility will accompany the next phase of frontend development.
+The separation between public architecture and implementation allows the platform's underlying technologies, processing methods, and intelligence capabilities to evolve without compromising its established architectural principles.
 
-Canonical schemas will continue to evolve through governed engineering processes as individual intelligence capabilities expand and additional architectural requirements emerge.
+Engineering progression, implementation verification, baseline evaluations, and capability development are maintained within the platform's engineering records and associated technical documentation.
 
 ---
 
