@@ -1,6 +1,6 @@
 # Platform Validation
 
-Version: 1.3
+Version: 1.4
 
 Status: Published
 
@@ -401,22 +401,37 @@ These developments demonstrate how specialized processing capabilities can evolv
 
 ### Comparative Visual Intelligence
 
-Development and targeted testing have expanded comparative handwritten observation and visual information acquisition.
+Development and targeted testing have expanded comparative handwritten intelligence and visual information acquisition.
 
 The expanded responsibilities include:
 
 - Comparative readings of handwritten information
+- AI-assisted identification of visually supported alternative readings
+- Deterministic character and sequence comparison
+- Identification of differences in character sequence length
+- Evaluation of mixed sequences containing letters, numbers, and symbols
 - Cross-reading consistency assessment
 - Identification of agreements and inconsistencies
 - Identification of additional observable information
+- Preservation of competing observations
+- Preservation of surrounding contextual information
 - Preservation of unresolved visual interpretations
 - Comparative visual information acquisition
 
 Extensive PDF visual intelligence testing provided an engineering environment for evaluating these responsibilities against complex operational information.
 
+Engineering observations demonstrated the importance of evaluating handwritten information beyond individual character recognition. The significance of a character or sequence may depend upon surrounding words, sentences, questions, responses, and observable contextual relationships.
+
+These observations influenced the development of complementary AI-assisted visual examination and deterministic comparative processing responsibilities.
+
 The objective is to expand the platform's ability to acquire reliable visual information while preserving the distinction between observation, contextual interpretation, inference, and verification.
 
 PDF processing represents one mechanism through which these responsibilities can be exercised. The broader visual intelligence architecture is not defined by that format.
+
+The capability architecture and associated engineering research are described in:
+
+- [Comparative Handwritten Intelligence](comparative-handwritten-intelligence.md)
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](../engineering-notebooks/comparative-handwritten-intelligence-research.md)
 
 ### Discovery and Contextual Intelligence
 
@@ -459,11 +474,15 @@ Current engineering priorities include:
 - Preserving information integrity and verification boundaries
 - Evaluating opportunities for additional intelligence acquisition
 
-The remaining untested agent responsibility is associated with frontend interaction, including receiving user questions and returning platform-generated responses.
+The platform is approaching the transition from its current backend development phase to frontend development.
 
-Evaluation of this responsibility will accompany the next phase of frontend development.
+The next development phase will establish the interaction between users and the platform, enabling testing and evaluation of the remaining frontend-facing agent responsibilities.
 
-The frontend will provide accessible interaction with accumulated organizational knowledge, supporting evidence, verification states, investigation capabilities, and evolving answers.
+This includes evaluating the submission of user questions, coordination with established backend intelligence capabilities, identification and presentation of supporting evidence, and delivery of traceable, verifiable, and explainable responses.
+
+The frontend will provide accessible interaction with accumulated organizational knowledge, supporting evidence, verification states, investigation capabilities, historical answers, and continuously evolving knowledge.
+
+Observations acquired during frontend development and user-interaction testing may also identify opportunities for further refinement of established backend intelligence responsibilities.
 
 Frontend development extends access to the platform's intelligence architecture rather than establishing the underlying intelligence responsibilities.
 
@@ -499,15 +518,16 @@ Rather than being designed independently of operational requirements, these capa
 
 This includes:
 
-- Intelligent Information Acquisition
+- [Intelligent Information Acquisition](intelligent-information-acquisition.md)
 - Visual Intelligence
+- [Comparative Handwritten Intelligence](comparative-handwritten-intelligence.md)
 - Discovery and Contextual Intelligence
 - Observation and Entity Intelligence
 - Relationship and Investigation Intelligence
 - Communication Intelligence
-- Knowledge Evolution
+- [Knowledge Evolution](knowledge-evolution.md)
 - Operational Intelligence
-- Evidence Impact Analysis
+- Information Impact Analysis
 - Explainable AI
 - Answer Accountability
 
@@ -518,6 +538,10 @@ Their collective contribution supports the acquisition, discovery, interpretatio
 Additional processing mechanisms and intelligence responsibilities can be introduced as organizational requirements, research, and technologies evolve.
 
 The capabilities through which intelligence is acquired and developed do not independently define the purpose or potential of the Continuous Intelligence Platform.
+
+The [Platform Capabilities collection](README.md) provides additional documentation describing established and evolving intelligence responsibilities.
+
+The associated engineering records preserve the research questions, validation observations, unexpected discoveries, and architectural decisions that influenced their development.
 
 ---
 
