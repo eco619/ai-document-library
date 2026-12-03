@@ -16,6 +16,12 @@ The platform is engineered to preserve those sources as authoritative artifacts,
 
 Artificial intelligence is a capability within the architecture. It is not the authority that establishes source identity, provenance, execution integrity, or verification state.
 
+The platform's specialized processing capabilities serve as complementary mechanisms through which intelligence is acquired, developed, and evaluated.
+
+Each performs a distinct responsibility within the broader architecture, contributing to organizational understanding without independently defining the platform's purpose or the boundaries of its intelligence.
+
+As additional processing capabilities emerge, the platform expands its ability to perceive, discover, connect, and understand information while preserving its established architectural principles.
+
 ## CIP Architectural Overview
 
 ![Continuous Intelligence Platform — Architectural Overview](docs/architecture/Continuous%20Intelligence%20Platform%20Overview.png)
@@ -48,15 +54,27 @@ Integration and implementation verification of the autonomous platform have been
 
 Diagnostic investigations during baseline testing identified routing requirements, model response timeouts, and token allocation limitations affecting downstream processing. These findings have guided targeted adjustments and further evaluation of individual agent responsibilities.
 
-Subsequent development has expanded comparative handwritten observation, visual context interpretation, and discovery intelligence. The objective extends beyond successful execution to determining how much reliable information and contextual knowledge can reasonably be acquired from individual agents and their combined responsibilities.
+Subsequent engineering research and extensive PDF visual intelligence testing have expanded comparative handwritten intelligence, visual context interpretation, and discovery intelligence.
 
-The platform is approaching the completion of its current backend development and baseline testing phase. The next planned development phase will focus on frontend architecture and user interaction.
+The resulting developments combine AI-assisted visual examination, deterministic character and sequence comparison, contextual information preservation, and the identification of additional observations and relationships that may not have been acquired during initial processing.
 
-Establishing an operational baseline does not establish a limit on the platform's capabilities. Individual agents and architectural responsibilities can continue to evolve as technology, research, and organizational requirements advance.
+These enhancements have undergone targeted testing and engineering evaluation. The objective extends beyond successful execution to expanding the quality, completeness, and reliability of intelligence acquired through individual agents and their combined responsibilities.
+
+The current engineering focus is on establishing a dependable backend operational baseline in preparation for the transition to frontend development.
+
+The next development phase will establish the interaction between users and the platform, enabling testing and evaluation of the remaining frontend-facing agent responsibilities, including the submission of user questions, coordination with established backend intelligence capabilities, and delivery of traceable, verifiable, and explainable responses.
+
+Establishing an operational baseline does not establish a limit on the platform's capabilities. Individual agents, processing mechanisms, canonical information contracts, and architectural responsibilities can continue to evolve as technology, research, and organizational requirements advance.
 
 **▶ [Watch the Autonomous Platform — Controlled Implementation Verification](docs/implementation-verification/autonomous-platform-controlled-execution.md)**
 
-Broader historical-project execution now continues through baseline testing and end-to-end evaluation of the integrated platform.
+Historical-project execution, baseline evaluations, diagnostic investigations, and subsequent capability research provide engineering references for evaluating the platform's continued development.
+
+Additional engineering records include:
+
+- [From Component Validation to Baseline Testing](docs/engineering-notebooks/from-component-validation-to-baseline-testing.md)
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](docs/engineering-notebooks/comparative-handwritten-intelligence-research.md)
+- [Platform Validation](docs/platform-capabilities/platform-validation.md)
 
 ### Baseline Test II Demonstrations
 
@@ -402,9 +420,17 @@ The implementation includes responsibilities for:
 - visual recovery;
 - visual analysis;
 - visual verification;
-- comparative handwritten observation;
+- comparative visual intelligence;
+- comparative handwritten intelligence;
+- AI-assisted identification of visually supported alternative readings;
+- deterministic character comparison;
+- deterministic sequence comparison;
+- identification of differences in character sequence length;
 - cross-reading consistency assessment;
-- identification of additional observable information; 
+- identification of agreements and inconsistencies;
+- identification of additional observable information;
+- preservation of competing observations;
+- preservation of surrounding contextual information;
 - preservation of unresolved visual interpretations; and
 - comparative visual information acquisition.
 
@@ -425,12 +451,23 @@ Relevant visual information can include:
 
 The objective is not merely image description. Visual processing must preserve the relationship between an interpretation, the location/context in which the information appeared, and the authoritative artifact from which it originated.
 
-Recent visual intelligence research has expanded the platform's ability to compare multiple readings of handwritten information, identify agreements and inconsistencies, and recover additional observable information that may not have been acquired during an initial reading.
+Recent visual intelligence research has expanded the platform's ability to examine multiple readings of handwritten information, identify agreements and inconsistencies, preserve competing interpretations, and recover additional observable information that may not have been acquired during an initial reading.
 
-The objective is to extend information acquisition beyond conventional OCR and visual description while preserving the distinction between directly observable information, contextual interpretation, inferred relationships, and verified findings.
+Comparative handwritten intelligence extends beyond individual character recognition. Letters, numbers, symbols, character sequences, surrounding sentences, questions, responses, and observable contextual relationships may influence the interpretation and significance of acquired information.
+
+The architecture combines complementary AI-assisted visual examination and deterministic comparative processing responsibilities without restricting examination to predetermined character substitutions or predefined combinations of letters, numbers, and symbols.
+
+Original observations, competing interpretations, contextual information, and unresolved conditions remain distinguishable so that subsequent intelligence responsibilities can evaluate their broader significance.
+
+The objective is to expand reliable information acquisition while preserving the distinction between directly observable information, contextual interpretation, inferred relationships, and independently verified findings.
 
 Comparative visual intelligence establishes an expanded operational capability while preserving opportunities for continued development as multimodal technologies evolve.
 
+Additional capability and engineering documentation:
+
+- [Intelligent Information Acquisition](docs/platform-capabilities/intelligent-information-acquisition.md)
+- [Comparative Handwritten Intelligence](docs/platform-capabilities/comparative-handwritten-intelligence.md)
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](docs/engineering-notebooks/comparative-handwritten-intelligence-research.md)
 ---
 
 ## 10. AI & Semantic Information Processing
@@ -992,6 +1029,14 @@ The platform contains logical record responsibilities including, but not limited
 
 These are logical responsibility boundaries. Physical persistence may evolve without changing their provenance or responsibility contracts.
 
+Canonical records establish governed and extensible information contracts between independently evolving platform responsibilities.
+
+These contracts establish the requirements for exchanging information without defining the boundaries of what the platform may acquire, discover, interpret, or learn.
+
+As previously unanticipated information, observations, relationships, and architectural requirements emerge, governed engineering processes provide for their evaluation and incorporation while preserving authoritative identity, historical knowledge, source lineage, and interoperability.
+
+Additional architectural documentation is maintained within [Canonical Schemas](docs/technical-library/canonical-schemas.md).
+
 ---
 
 # Autonomous Execution Model
@@ -1077,6 +1122,20 @@ This distinction is central to the engineering process:
 
 > **Determine where the process actually stopped before changing what already worked.**
 
+Engineering evaluation extends beyond identifying execution failures or determining whether individual responsibilities perform as intended.
+
+Testing and research may reveal previously unanticipated information, contextual relationships, processing opportunities, and architectural requirements.
+
+The discovery of additional information does not necessarily establish a failure of an existing intelligence responsibility. It may instead identify an opportunity to expand that responsibility or introduce a complementary capability.
+
+An operational baseline establishes an engineering reference against which future development can be evaluated rather than a boundary on the platform's intelligence capabilities.
+
+The engineering progression, research methodology, and associated architectural discoveries are preserved within:
+
+- [CIP Engineering Development Notebook](docs/engineering-notebooks/cip-engineering-development.md)
+- [From Component Validation to Baseline Testing](docs/engineering-notebooks/from-component-validation-to-baseline-testing.md)
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](docs/engineering-notebooks/comparative-handwritten-intelligence-research.md)
+
 ---
 
 # Architectural Principles
@@ -1103,7 +1162,17 @@ The platform is governed by principles including:
 - **Traceable Knowledge Evolution**
 - **Validation Before Integration**
 - **Implementation Verification Before Architectural Redesign**
+- Extensibility Without Knowledge Restriction
+- Specialized Processing Without Intelligence Boundaries
+- Information Coverage Beyond Successful Execution
+- Preservation of Competing Observations and Unresolved Interpretations
+- Operational Baselines as Engineering References
+- Governed Architectural Evolution
 - **Human Accountability**
+
+Neither the mechanisms through which the platform acquires information nor the structures through which it exchanges information should define the limits of its intelligence.
+
+The architecture must remain capable of expanding its understanding while preserving authoritative source information, established information contracts, verification boundaries, historical knowledge, and human accountability.
 
 ---
 
@@ -1125,9 +1194,17 @@ The active implementation is centered on:
 - relationship records; and
 - traceable knowledge records.
 
-Current engineering priorities focus on establishing a dependable backend operational baseline, evaluating integrated platform behavior, maximizing reliable information acquisition, and validating recent capability enhancements against known historical project information.
+Current engineering priorities focus on establishing a dependable backend operational baseline, refining integrated platform behavior, and expanding the quality, completeness, and reliability of acquired intelligence through continued engineering research and targeted evaluation.
 
-With autonomous execution and implementation verification established, the next planned development phase will focus on frontend architecture and user interaction. The frontend will provide access to accumulated organizational knowledge, source-supporting information, verification states, investigation capabilities, and evolving answers without requiring users to understand the underlying platform architecture.
+With autonomous execution, Implementation Verification, Baseline Tests I and II, and extensive visual intelligence testing established, the platform is approaching the transition to frontend development.
+
+The next development phase will establish user interaction with the platform and enable testing and evaluation of the remaining frontend-facing agent responsibilities.
+
+The frontend will provide access to accumulated organizational knowledge, supporting evidence, source lineage, verification states, investigation capabilities, historical answers, and continuously evolving knowledge without requiring users to understand the underlying platform architecture.
+
+Frontend development extends access to the platform's intelligence rather than establishing the underlying intelligence responsibilities.
+
+Observations acquired during frontend development and user-interaction testing may also identify opportunities for further refinement of established backend intelligence responsibilities.
 
 Infrastructure and deployment technologies will continue to be introduced according to demonstrated engineering requirements rather than unnecessary architectural complexity.
 
@@ -1213,19 +1290,55 @@ This boundary permits technical evaluation of the architecture without publishin
 
 ---
 
-# Technical Library
+## Repository Documentation
 
-Detailed engineering material is maintained in the
-[`technical-library`](technical-library/) directory.
+The Continuous Intelligence Platform documentation is organized into complementary collections describing its architectural foundation, intelligence capabilities, engineering methodology, historical development, and continued evolution.
+
+### Technical Library
+
+The [Technical Library](docs/technical-library/README.md) explains how the platform is engineered.
 
 | Document | Purpose |
-|---|---|
-| [Design Philosophy](technical-library/design-philosophy.md) | Engineering principles governing the platform |
-| [Architectural Rationale](technical-library/architectural-rationale.md) | Rationale behind major architectural decisions |
-| [Canonical Schemas](technical-library/canonical-schemas.md) | Canonical record architecture and data contracts |
-| [Forensics Playbook](technical-library/forensics-playbook.md) | Explainable provenance and investigation workflows |
-| [Platform Capabilities](technical-library/platform-capabilities.md) | Documented platform capabilities and responsibility boundaries |
-| [Style Guide](technical-library/style-guide.md) | Documentation conventions and technical writing standards |
+| --- | --- |
+| [Design Philosophy](docs/technical-library/design-philosophy.md) | Engineering principles governing the platform |
+| [Architectural Rationale](docs/technical-library/architectural-rationale.md) | Rationale behind major architectural decisions |
+| [Canonical Schemas](docs/technical-library/canonical-schemas.md) | Canonical record architecture and governed information contracts |
+| [Forensics Playbook](docs/technical-library/forensics-playbook.md) | Explainable provenance and investigation workflows |
+| [Platform Capabilities](docs/technical-library/platform-capabilities.md) | Detailed platform capabilities and architectural responsibility boundaries |
+| [Style Guide](docs/technical-library/style-guide.md) | Documentation conventions and technical writing standards |
+
+### Platform Capabilities
+
+The [Platform Capabilities collection](docs/platform-capabilities/README.md) explains what the platform enables organizations to accomplish through its established and evolving intelligence responsibilities.
+
+| Document | Purpose |
+| --- | --- |
+| [Intelligent Information Acquisition](docs/platform-capabilities/intelligent-information-acquisition.md) | Specialized acquisition, recovery, contextual discovery, source preservation, and verification responsibilities |
+| [Comparative Handwritten Intelligence](docs/platform-capabilities/comparative-handwritten-intelligence.md) | AI-assisted visual examination, deterministic comparison, mixed-character ambiguity, contextual information, and uncertainty preservation |
+| [Platform Validation](docs/platform-capabilities/platform-validation.md) | Real-world validation, integrated execution evaluation, baseline testing, and subsequent capability development |
+| [Knowledge Evolution](docs/platform-capabilities/knowledge-evolution.md) | Historical answer preservation, information impact evaluation, and accountable knowledge evolution |
+
+### Engineering Notebooks
+
+The Engineering Notebooks preserve the research questions, engineering observations, architectural discoveries, development decisions, and testing methodology that influenced the platform's evolution.
+
+| Document | Purpose |
+| --- | --- |
+| [CIP Engineering Development Notebook](docs/engineering-notebooks/cip-engineering-development.md) | Foundational engineering history, development methodology, component Validation, and architectural principles |
+| [From Component Validation to Baseline Testing](docs/engineering-notebooks/from-component-validation-to-baseline-testing.md) | Progression from independently validated responsibilities to integrated autonomous platform evaluation |
+| [Comparative Handwritten Intelligence Research](docs/engineering-notebooks/comparative-handwritten-intelligence-research.md) | Research progression from visual observation to contextual understanding and deterministic comparative intelligence |
+
+### Implementation and Execution Records
+
+| Document | Purpose |
+| --- | --- |
+| [Platform Implementation and Execution Record](docs/platform-implementation-and-execution-record.md) | Platform implementation and execution engineering history |
+| [Implementation Verification](docs/implementation-verification/README.md) | Verification of integrated architectural responsibilities and autonomous execution |
+| [Autonomous Platform — Controlled Execution](docs/implementation-verification/autonomous-platform-controlled-execution.md) | Controlled autonomous platform execution |
+| [Baseline Testing](docs/baseline-testing/baseline-testing.md) | Engineering evaluation of integrated platform behavior |
+| [Platform Observability and Execution State](docs/architecture/platform-observability-execution-state.md) | Platform observability and execution-state architecture |
+
+Together, these collections provide an understanding of the platform's architectural foundation, operational capabilities, engineering progression, research discoveries, and continued evolution.
 
 ---
 
