@@ -1,6 +1,6 @@
 # Intelligent Information Acquisition
 
-Version: 1.1
+Version: 1.2
 
 Status: Published
 
@@ -8,13 +8,17 @@ Status: Published
 
 ## Introduction
 
-Intelligent Information Acquisition is a specialized capability within the Continuous Intelligence Platform (CIP) responsible for acquiring, recovering, interpreting, and verifying information while preserving authoritative source identity, contextual relationships, and information lineage.
+Intelligent Information Acquisition is a specialized capability within the Continuous Intelligence Platform (CIP) responsible for acquiring, recovering, interpreting, and evaluating information while preserving authoritative source identity, contextual relationships, and information lineage.
 
 Information acquisition encompasses multiple complementary processing responsibilities, including native extraction, optical character recognition, visual observation, contextual interpretation, comparative analysis, recovery, and discovery.
 
+These specialized processing capabilities serve as mechanisms through which the platform acquires information and develops its understanding. Individual processing methods contribute to the platform's intelligence without independently defining its purpose or the boundaries of what it may discover, interpret, or learn.
+
 The platform evaluates the characteristics of each artifact to determine appropriate processing paths, assess information coverage, preserve information integrity, and record supporting evidence, verification states, and unresolved interpretations.
 
-The objective is to acquire reliable information and preserve the context necessary for transforming organizational information into traceable, verifiable, and evolving knowledge.
+As additional acquisition capabilities emerge, the platform expands its ability to perceive, recover, and understand information while preserving its established architectural principles.
+
+The objective is to acquire reliable information and preserve the context necessary for developing traceable, verifiable, and continuously evolving organizational knowledge.
 
 ---
 
@@ -65,6 +69,12 @@ Information acquisition supports multiple artifact formats and processing paths,
 - Additional supported and recovered formats
 
 The architecture permits additional specialized processing capabilities to be introduced without redefining authoritative source identity, information lineage, or downstream verification responsibilities.
+
+Supported information formats represent established acquisition paths rather than the boundaries of the platform's intelligence.
+
+As additional information formats, representations, and processing technologies emerge, specialized acquisition responsibilities can be introduced or expanded without compromising established information contracts, authoritative source preservation, or architectural integrity.
+
+The objective is not simply to increase the number of supported formats, but to expand the platform's ability to acquire information that may otherwise remain inaccessible, unidentified, or unresolved.
 
 ---
 
@@ -163,20 +173,56 @@ These observations remain traceable to the original artifact and are preserved t
 
 Comparative visual intelligence extends information acquisition through the evaluation of multiple readings of the same visual information.
 
-Recent engineering development has expanded the platform's responsibilities to include:
+Engineering research has expanded the platform's responsibilities to include:
 
-- Comparative handwritten observation
+- Comparative handwritten intelligence
+- AI-assisted identification of visually supported alternative readings
+- Deterministic character and sequence comparison
 - Cross-reading consistency assessment
 - Identification of agreements and inconsistencies
 - Identification of additional observable information
+- Preservation of competing observations
 - Preservation of unresolved visual interpretations
 - Comparative visual information acquisition
+- Contextual information preservation
 
-The objective is to determine whether additional reliable information can be acquired through comparative processing that may not have been identified during an initial reading.
+The objective is to determine whether additional reliable information can be acquired through complementary processing that may not have been identified during an initial reading.
 
 Directly observable information, contextual interpretation, inferred relationships, and verified findings remain distinguishable within the architecture.
 
 Comparative agreement does not automatically establish verification.
+
+### Comparative Handwritten Intelligence
+
+Handwritten information introduces acquisition challenges that extend beyond individual character recognition.
+
+Letters, numbers, symbols, character sequences, spacing, and visual similarities may produce multiple plausible interpretations of the same information.
+
+The significance of an individual character may also depend upon its position within a sequence, its relationship to surrounding information, or its contribution to a larger sentence, question, or response.
+
+Comparative handwritten intelligence combines complementary processing responsibilities, including:
+
+- AI-assisted visual examination
+- Identification of visually supported alternative readings
+- Deterministic character comparison
+- Deterministic sequence comparison
+- Identification of differences in character sequence length
+- Preservation of letters, numbers, symbols, and character distinctions
+- Preservation of surrounding sentences and contextual information
+- Preservation of question-and-response observations
+- Confidence assessment and uncertainty preservation
+- Authoritative source identification and traceability
+
+The architecture does not restrict comparative examination to predetermined character substitutions or predefined combinations of letters, numbers, and symbols.
+
+Original observations and competing interpretations remain distinguishable, allowing subsequent intelligence responsibilities to evaluate their contextual significance without prematurely resolving uncertainty.
+
+The objective is not simply to determine what individual characters may represent, but to preserve the information necessary for understanding what those characters may contribute to a broader context.
+
+Additional documentation:
+
+- [Comparative Handwritten Intelligence](comparative-handwritten-intelligence.md)
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](../engineering-notebooks/comparative-handwritten-intelligence-research.md)
 
 ---
 
@@ -247,12 +293,16 @@ Intelligent Information Acquisition provides supporting information to other arc
 - Relationship and Investigation Intelligence
 - Communication Intelligence
 - Knowledge Evolution
-- Evidence Impact Analysis
+- Information Impact Analysis
 - Operational Intelligence
 - Explainable AI
 - Answer Accountability
 
 Information acquisition, interpretation, verification, relationship construction, and knowledge evolution remain distinguishable architectural responsibilities.
+
+Information acquired through individual processing responsibilities may contribute to discoveries, relationships, interpretations, and organizational knowledge that were not anticipated during the initial acquisition process.
+
+The governed exchange of information between specialized responsibilities allows the platform to develop understanding beyond what any individual acquisition mechanism can independently establish.
 
 Trustworthy organizational knowledge depends upon reliable information acquisition, authoritative source preservation, contextual understanding, independent verification, and accountable interpretation.
 
@@ -264,9 +314,19 @@ The platform's foundational information acquisition responsibilities underwent s
 
 Implementation Verification and Baseline Tests I and II have established execution references for evaluating integrated information acquisition, artifact routing, source preservation, verification states, and downstream information availability.
 
-Subsequent engineering development has expanded comparative visual intelligence and discovery intelligence.
+Extensive PDF visual intelligence testing provided additional engineering observations concerning information coverage, handwritten interpretation, contextual relationships, competing visual readings, and the limitations of individual acquisition paths.
 
-These enhancements remain subject to applicable validation and integrated evaluation as the platform approaches completion of its current backend development and baseline testing phase.
+Subsequent engineering development has expanded comparative visual intelligence, comparative handwritten intelligence, and discovery intelligence.
+
+These enhancements have undergone targeted testing and engineering evaluation, with continued refinement focused on expanding the quality, completeness, and reliability of acquired intelligence.
+
+Findings from these engineering activities continue to inform the development of individual acquisition responsibilities and their relationships with complementary intelligence capabilities.
+
+The current engineering focus is on establishing a dependable backend operational baseline in preparation for the transition to frontend development.
+
+The next development phase will establish the interaction between users and the platform, enabling testing and evaluation of the remaining frontend-facing agent responsibilities, including the submission of user questions, coordination with established backend intelligence capabilities, and delivery of traceable, verifiable, and explainable responses.
+
+Individual backend intelligence responsibilities will continue to evolve as engineering research, technological advancements, and organizational requirements introduce new opportunities for capability expansion.
 
 Establishing an operational baseline does not establish a limit on the platform's information acquisition capabilities.
 
@@ -274,13 +334,21 @@ Establishing an operational baseline does not establish a limit on the platform'
 
 ## Design Philosophy
 
-Information acquisition is an architectural responsibility within a broader organizational intelligence platform.
+Information acquisition is a specialized architectural responsibility within a broader organizational intelligence platform.
 
 Its objective is to acquire reliable information, preserve authoritative sources, understand context, identify additional information, maintain traceable relationships, and provide supporting evidence for independent verification and subsequent knowledge responsibilities.
 
+Individual acquisition mechanisms represent the means through which the platform perceives and acquires information rather than the boundaries of its intelligence.
+
+As additional acquisition capabilities emerge, the platform expands its ability to perceive, discover, connect, and understand information that may previously have remained inaccessible or unidentified.
+
 Information acquisition does not independently establish organizational knowledge.
 
-Organizational knowledge emerges through the governed interaction of information acquisition, contextual interpretation, discovery, relationship intelligence, verification, and continuous knowledge evolution.
+Organizational knowledge emerges through the governed interaction of information acquisition, contextual interpretation, discovery, relationship intelligence, independent verification, and continuous knowledge evolution.
+
+Neither the mechanisms through which the platform acquires information nor the structures through which it exchanges information should define the limits of its intelligence.
+
+The objective is to continuously expand the platform's ability to acquire and develop organizational knowledge while preserving authoritative source information, architectural integrity, independent verification, and human accountability.
 
 ---
 
