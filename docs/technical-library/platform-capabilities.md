@@ -67,6 +67,10 @@ The established architectural and intelligence responsibilities include:
 - Visual intelligence
 - Handwritten information interpretation
 - Comparative visual intelligence
+- Comparative handwritten intelligence
+- AI-assisted identification of visually supported alternative readings
+- Deterministic character and sequence comparison
+- Preservation of competing observations and unresolved interpretations
 - Contextual discovery
 - Information recovery
 - Information coverage assessment
@@ -134,6 +138,14 @@ The platform has subsequently progressed through:
 - Expanded discovery and contextual intelligence development and testing
 
 Observations from these engineering activities have informed the refinement of individual agent responsibilities, processing paths, information acquisition methods, and architectural relationships.
+
+Research into comparative handwritten intelligence expanded the platform's ability to acquire and evaluate information containing mixed character sequences, letters, numbers, symbols, competing visual readings, and unresolved interpretations.
+
+This research also established the importance of preserving the surrounding sentence, question, response, and observable relationships so that complementary intelligence responsibilities can evaluate information beyond individual character recognition.
+
+The resulting development combines AI-assisted visual examination with deterministic comparison while preserving authoritative evidence, original observations, contextual information, and uncertainty.
+
+The research progression and architectural discoveries are preserved within the [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](../engineering-notebooks/comparative-handwritten-intelligence-research.md) Engineering Notebook.
 
 The current engineering focus is on establishing a dependable backend operational baseline while continuing to improve the quality, completeness, and reliability of acquired intelligence.
 
@@ -275,10 +287,11 @@ Human accountability remains an essential architectural principle as autonomous 
 
 The following published documents describe established architectural capabilities, engineering observations, and the principles governing their continued development.
 
-| Capability | Description |
-|---|---|
+| **Capability** | **Description** |
+| --- | --- |
 | [Intelligent Information Acquisition](intelligent-information-acquisition.md) | Explains specialized information acquisition, visual intelligence, contextual discovery, comparative processing, source preservation, and verification responsibilities. |
-| [Platform Validation](platform-validation.md) | Describes the real-world engineering methodology, component Validation, Implementation Verification, Baseline Testing, and subsequent capability development that have informed the platform's architecture. |
+| [Comparative Handwritten Intelligence](comparative-handwritten-intelligence.md) | Explains AI-assisted handwritten examination, deterministic character and sequence comparison, mixed-character ambiguity, contextual information preservation, competing observations, and unresolved interpretations. |
+| [Platform Validation](platform-validation.md) | Describes the real-world engineering methodology, component validation, Implementation Verification, Baseline Testing, and subsequent capability development that have informed the platform's architecture. |
 | [Knowledge Evolution](knowledge-evolution.md) | Explains how the platform evaluates newly available information, preserves historical answers, identifies affected conclusions, and establishes an accountable history of evolving organizational knowledge. |
 
 ### Additional Capability Documentation
@@ -323,6 +336,7 @@ Topics include:
 - Intelligent Information Acquisition
 - Contextual Discovery
 - Visual Intelligence
+- Comparative Handwritten Intelligence
 - Organizational Intelligence
 - Independent Verification
 - Knowledge Evolution
@@ -332,6 +346,14 @@ Topics include:
 ### Engineering Records
 
 Preserve the progression of the platform through research, testing, implementation, autonomous execution, diagnostic investigation, and architectural refinement.
+
+Engineering records also preserve the research questions, unexpected observations, architectural discoveries, and engineering decisions that influence the continued expansion of individual intelligence responsibilities.
+
+These records establish a historical understanding of not only what capabilities were developed, but how their underlying engineering requirements were discovered and evaluated.
+
+Related engineering research includes:
+
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](../engineering-notebooks/comparative-handwritten-intelligence-research.md)
 
 Together, these collections provide an understanding of the platform's engineering foundation, operational capabilities, historical development, and continued architectural evolution.
 
