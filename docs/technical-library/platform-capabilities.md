@@ -289,10 +289,10 @@ The following published documents describe established architectural capabilitie
 
 | **Capability** | **Description** |
 | --- | --- |
-| [Intelligent Information Acquisition](intelligent-information-acquisition.md) | Explains specialized information acquisition, visual intelligence, contextual discovery, comparative processing, source preservation, and verification responsibilities. |
-| [Comparative Handwritten Intelligence](comparative-handwritten-intelligence.md) | Explains AI-assisted handwritten examination, deterministic character and sequence comparison, mixed-character ambiguity, contextual information preservation, competing observations, and unresolved interpretations. |
-| [Platform Validation](platform-validation.md) | Describes the real-world engineering methodology, component validation, Implementation Verification, Baseline Testing, and subsequent capability development that have informed the platform's architecture. |
-| [Knowledge Evolution](knowledge-evolution.md) | Explains how the platform evaluates newly available information, preserves historical answers, identifies affected conclusions, and establishes an accountable history of evolving organizational knowledge. |
+| [Intelligent Information Acquisition](../platform-capabilities/intelligent-document-extraction.md) | Explains specialized information acquisition, visual intelligence, contextual discovery, comparative processing, source preservation, and verification responsibilities. |
+| [Comparative Handwritten Intelligence](../platform-capabilities/comparative-handwritten-intelligence.md) | Explains AI-assisted handwritten examination, deterministic character and sequence comparison, mixed-character ambiguity, contextual information preservation, competing observations, and unresolved interpretations. |
+| [Platform Validation](../platform-capabilities/platform-validation.md) | Describes the real-world engineering methodology, component validation, Implementation Verification, Baseline Testing, and subsequent capability development that have informed the platform's architecture. |
+| [Knowledge Evolution](../platform-capabilities/knowledge-evolution.md) | Explains how the platform evaluates newly available information, preserves historical answers, identifies affected conclusions, and establishes an accountable history of evolving organizational knowledge. |
 
 ### Additional Capability Documentation
 
