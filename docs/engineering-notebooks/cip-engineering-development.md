@@ -418,45 +418,67 @@ Those conditions became the focus of the next stage of engineering.
 
 ---
 
-## Relationship to the Platform Integration & Testing Engineering Notebooks
+## Relationship to the Continuing CIP Engineering Records
 
-The CIP engineering history spans more than one notebook series.
+The CIP engineering history spans multiple notebook series and dedicated research records.
 
-This notebook preserves the architecture and early engineering development of
-the platform, including the construction, standalone execution, testing, and
-Validation of individual agents and components.
+This notebook preserves the architecture and early engineering development of the platform, including the construction, standalone execution, testing, and Validation of individual agents and components.
 
-The **CIP Platform Integration & Testing Engineering Notebooks**, currently
-consisting of 35 notebooks, preserve the next stage of development.
+The **CIP Platform Integration & Testing Engineering Notebooks**, initially consisting of 35 notebooks, preserve the next stage of development.
 
-That record begins with bringing the validated standalone responsibilities
-together into a single autonomous platform.
+That record begins with bringing the validated standalone responsibilities together into a single autonomous platform.
 
-The notebooks document the engineering work and issues that emerged as
-previously independent responsibilities began operating together through the
-autonomous ingestion process.
+The notebooks document the engineering work and issues that emerged as previously independent responsibilities began operating together through autonomous platform execution.
 
-This includes implementation, integration, orchestration, execution behavior,
-information movement, failures, troubleshooting, corrections, retesting, and
-the progression of the platform through Implementation Verification and into
-Baseline Testing.
+This includes implementation, integration, orchestration, execution behavior, information movement, failures, troubleshooting, corrections, retesting, and the progression of the platform through Implementation Verification and into Baseline Testing.
 
-The notebook series therefore extends beyond the initial integration work. It
-continues as a record of system-level testing and engineering development as
-CIP is exercised against increasingly complete and representative project
-information.
+The engineering record subsequently expanded to include dedicated notebooks documenting:
 
-A problem discovered during autonomous platform testing does not automatically
-mean that the underlying standalone component failed its previous Validation.
+- Baseline Test I
+- Baseline Test II
+- Comparative Handwritten Intelligence Research
 
-Integration and system-level testing can expose problems in orchestration,
-linkage, information transfer, execution order, paths, dependencies, or other
-interactions between otherwise validated responsibilities.
+The Baseline Testing notebooks preserve the evaluation of integrated platform behavior, execution results, diagnostic investigations, processing dependencies, information acquisition, verification states, corrective measures, and subsequent engineering refinements.
 
-Together, the notebook series preserve the transition from individually
-validated engineering responsibilities to an integrated autonomous system and
-the subsequent evaluation of that system under increasingly realistic
-conditions.
+The comparative handwritten intelligence research notebooks preserve the research questions, unexpected observations, competing interpretations, architectural discoveries, and engineering decisions that influenced the expansion of specialized intelligence responsibilities.
+
+These records demonstrate that engineering development extends beyond correcting execution failures. Testing and research may also reveal previously unanticipated information, relationships, processing opportunities, and architectural requirements.
+
+A problem discovered during autonomous platform testing does not automatically mean that the underlying standalone component failed its previous Validation.
+
+Integration and system-level testing can expose problems in orchestration, linkage, information transfer, execution order, paths, dependencies, or other interactions between otherwise validated responsibilities.
+
+Similarly, the discovery of additional information or previously unidentified relationships does not necessarily establish a failure of an existing intelligence responsibility. It may instead reveal an opportunity to expand that responsibility or introduce a complementary capability.
+
+The engineering records will continue to expand as the platform establishes its backend operational baseline, transitions into frontend development, evaluates the remaining frontend-facing agent responsibilities, and continues its architectural evolution.
+
+Together, these records preserve the continuous engineering progression from initial architectural reasoning and individually validated responsibilities through autonomous platform implementation, integrated testing, diagnostic investigation, specialized intelligence research, capability expansion, and subsequent development.
+
+---
+
+## From Engineering Principles to Applied Research
+
+The principles established during early platform development continued to influence subsequent engineering research, baseline evaluations, and the expansion of individual intelligence responsibilities.
+
+Research into comparative handwritten intelligence provides an example of how these principles influenced the development of the platform.
+
+The engineering challenge extended beyond determining whether AI could recognize handwritten characters. It required an understanding of how letters, numbers, symbols, character sequences, surrounding sentences, questions, responses, and contextual relationships could influence the interpretation of acquired information.
+
+Unexpected readings, competing interpretations, and information omitted during initial visual examination became opportunities for further investigation rather than conditions to be automatically corrected or discarded.
+
+This research led to the development of complementary AI-assisted visual examination and deterministic comparative processing responsibilities while preserving authoritative evidence, original observations, contextual information, and unresolved interpretations.
+
+The progression illustrates how observations made during testing can reveal engineering requirements that were not anticipated during the original architectural design.
+
+The associated research and engineering discoveries are preserved within:
+
+- [Comparative Handwritten Intelligence — From Visual Observation to Contextual Understanding](comparative-handwritten-intelligence-research.md)
+
+The resulting intelligence capability is described within:
+
+- [Comparative Handwritten Intelligence](../platform-capabilities/comparative-handwritten-intelligence.md)
+
+These records demonstrate the continued application of the engineering principles established during the early development of CIP.
 
 ---
 
@@ -547,9 +569,31 @@ The development history represented by these records can be summarized as:
 
 ↓
 
+**Diagnostic Investigation and Capability Expansion**
+
+↓
+
+**Targeted Testing and Engineering Refinement**
+
+↓
+
+**Backend Operational Baseline**
+
+↓
+
+**Frontend Development and User-Interaction Testing**
+
+↓
+
 **Continuous Evolution**
 
 Documentation occurs throughout this progression.
+
+The progression represents the engineering path rather than a rigid sequence of completed development stages.
+
+Individual intelligence responsibilities may continue to evolve as observations, testing, research, and technological advancements reveal additional engineering requirements and opportunities.
+
+Establishing a backend operational baseline provides a foundation for frontend development without establishing a limit on the platform's underlying intelligence capabilities.
 
 ---
 
@@ -589,6 +633,12 @@ accepted or automatically corrected.**
 
 **Intelligence should be allowed to identify possibilities without automatically
 being granted authority to act upon them.**
+
+**Neither the mechanisms through which intelligence acquires information nor the structures through which it exchanges information should define the limits of its intelligence.**
+
+**An operational baseline establishes an engineering reference rather than a boundary on future intelligence capabilities.**
+
+**The discovery of previously unanticipated information may reveal limitations in the existing architecture rather than limitations in the information itself.**
 
 Intelligent systems require sufficient understanding of the technology to
 recognize its capabilities and limitations, sufficient understanding of the
